@@ -32,10 +32,4 @@ Die App ist eine installierbare Web-App (PWA): Sie läuft auf Android, iPhone/iP
 
 Neue Dateien über die alten kopieren und committen. Installierte Apps laden das Update beim nächsten Start mit Internetverbindung.
 
-## Weitere App: Vektor-Converter
-
-Im Ordner `vektor-converter/` liegt der HKIMG Vektor-Converter: Rastergrafiken (PNG, JPEG, JPEG 2000, JPEG XL, JPS, MPO, AVIF, BMP, TIFF, Targa, PBM/PGM/PPM) werden in EPS, AI, SVG oder PDF umgewandelt, in RGB oder CMYK (FOGRA39), mit transparentem Hintergrund und KI-Freistellung direkt im Gerät.
-
-Erreichbar unter `https://helmutkmediagroup.github.io/hkimg-einteilungsbogen/vektor-converter/index.html`. Details und Lizenzen: `vektor-converter/LIESMICH.txt`.
-
 Lizenzen eingebetteter Komponenten: jsPDF und svg2pdf.js (MIT), Montserrat, Inter und IBM Plex Mono (SIL Open Font License 1.1).
